@@ -176,9 +176,16 @@ export default function App() {
   const badgeLabel = (b?: string) => (b === 'new' ? t('product.badgeNew') : b === 'sale' ? t('product.badgeSale') : b === 'best' ? t('product.badgeBest') : '')
   const tile = (p: Product, big = false) => {
     const Icon = ICONS[p.icon] || Package
+    if (!p.image) {
+      return (
+        <div className="flex items-center justify-center rounded-2xl" style={{ backgroundColor: p.color, height: big ? 240 : 160 }}>
+          <Icon size={big ? 96 : 64} weight="duotone" className="text-white opacity-90" />
+        </div>
+      )
+    }
     return (
-      <div className="flex items-center justify-center rounded-2xl" style={{ backgroundColor: p.color, height: big ? 240 : 160 }}>
-        <Icon size={big ? 96 : 64} weight="duotone" className="text-white opacity-90" />
+      <div className="overflow-hidden rounded-2xl" style={{ height: big ? 240 : 160 }}>
+        <img src={p.image} alt={L(p.nameEn, p.nameAr)} loading="lazy" className="h-full w-full object-cover" />
       </div>
     )
   }
@@ -282,7 +289,7 @@ export default function App() {
                 const Icon = first ? ICONS[first.icon] : Armchair
                 return (
                   <button key={c.id} type="button" onClick={() => { setCat(c.id); document.getElementById('shop')?.scrollIntoView({ behavior: 'smooth' }) }} className="motion-hover rounded-2xl border border-line bg-surface p-4 text-start transition-transform duration-300 hover:-translate-y-1 active:scale-95">
-                    <span className="flex h-16 items-center justify-center rounded-xl" style={{ backgroundColor: first?.color || '#B4552D' }}><Icon size={32} weight="duotone" className="text-white" /></span>
+                    {first ? <img src={first.image} alt="" loading="lazy" className="h-16 w-full rounded-xl object-cover" /> : <span className="flex h-16 items-center justify-center rounded-xl" style={{ backgroundColor: '#B4552D' }}><Icon size={32} weight="duotone" className="text-white" /></span>}
                     <span className="title-3 mt-4 block">{L(c.en, c.ar)}</span>
                     <span className="caption-2 text-muted">{PRODUCTS.filter((p) => p.category === c.id).length} {t('toolbar.results', { count: PRODUCTS.filter((p) => p.category === c.id).length }).replace(/^[0-9]+ /, '')}{t('common.viewAll')}</span>
                   </button>

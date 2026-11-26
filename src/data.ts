@@ -1,6 +1,6 @@
 export type Spec = { labelEn: string; labelAr: string; valueEn: string; valueAr: string }
 export type Product = {
-  id: string; category: string; icon: string; color: string; price: number; oldPrice?: number
+  id: string; category: string; icon: string; color: string; image: string; price: number; oldPrice?: number
   nameEn: string; nameAr: string; descEn: string; descAr: string
   rating: number; reviews: number; stock: number; badge?: string
   specs: Spec[]; extra?: Record<string, string>
@@ -15,6 +15,7 @@ export const PRODUCTS: Product[] = [
     "category": "living",
     "icon": "Armchair",
     "color": "#B4552D",
+    "image": "https://images.pexels.com/photos/4846087/pexels-photo-4846087.jpeg?cs=tinysrgb&dpr=1&w=500",
     "price": 3249.47,
     "nameEn": "Noura lounge sofa",
     "nameAr": "كنبة نورة",
@@ -56,6 +57,7 @@ export const PRODUCTS: Product[] = [
     "category": "living",
     "icon": "Chair",
     "color": "#7A6A53",
+    "image": "https://images.pexels.com/photos/6078545/pexels-photo-6078545.jpeg?cs=tinysrgb&dpr=1&w=500",
     "price": 1299.13,
     "nameEn": "Rattan accent chair",
     "nameAr": "كرسي راتان",
@@ -97,6 +99,7 @@ export const PRODUCTS: Product[] = [
     "category": "bedroom",
     "icon": "Bed",
     "color": "#5C6650",
+    "image": "https://images.pexels.com/photos/6903157/pexels-photo-6903157.jpeg?cs=tinysrgb&dpr=1&w=500",
     "price": 6899.29,
     "nameEn": "Sahara oak bed",
     "nameAr": "سرير صحارى خشب البلوط",
@@ -139,6 +142,7 @@ export const PRODUCTS: Product[] = [
     "category": "dining",
     "icon": "Table",
     "color": "#8C5A2B",
+    "image": "https://images.pexels.com/photos/7180275/pexels-photo-7180275.jpeg?cs=tinysrgb&dpr=1&w=500",
     "price": 4199.71,
     "nameEn": "Family oak table",
     "nameAr": "طاولة عائلة من البلوط",
@@ -179,6 +183,7 @@ export const PRODUCTS: Product[] = [
     "category": "office",
     "icon": "Lamp",
     "color": "#2F3E46",
+    "image": "https://images.pexels.com/photos/373904/pexels-photo-373904.jpeg?cs=tinysrgb&dpr=1&w=500",
     "price": 549.37,
     "nameEn": "Studio desk lamp",
     "nameAr": "مصباح مكتب ستوديو",
@@ -219,6 +224,7 @@ export const PRODUCTS: Product[] = [
     "category": "office",
     "icon": "Books",
     "color": "#6B4F2A",
+    "image": "https://images.pexels.com/photos/29236098/pexels-photo-29236098/free-photo-of-cozy-reading-corner-with-modern-lamp.jpeg?cs=tinysrgb&dpr=1&w=500",
     "price": 2199.19,
     "nameEn": "Atlas bookshelf",
     "nameAr": "رف أطلس للكتب",
@@ -259,6 +265,7 @@ export const PRODUCTS: Product[] = [
     "category": "living",
     "icon": "Table",
     "color": "#A67C52",
+    "image": "https://images.pexels.com/photos/7018400/pexels-photo-7018400.jpeg?cs=tinysrgb&dpr=1&w=500",
     "price": 949.63,
     "nameEn": "Round coffee table",
     "nameAr": "طاولة قهوة دائرية",
@@ -300,6 +307,7 @@ export const PRODUCTS: Product[] = [
     "category": "bedroom",
     "icon": "Archive",
     "color": "#4A5D54",
+    "image": "https://images.pexels.com/photos/6438756/pexels-photo-6438756.jpeg?cs=tinysrgb&dpr=1&w=500",
     "price": 1599.87,
     "nameEn": "Linen wardrobe",
     "nameAr": "دولاب لينن",
@@ -340,6 +348,7 @@ export const PRODUCTS: Product[] = [
     "category": "dining",
     "icon": "Chair",
     "color": "#7C4A2D",
+    "image": "https://images.pexels.com/photos/3773579/pexels-photo-3773579.png?cs=tinysrgb&dpr=1&w=500",
     "price": 749.41,
     "nameEn": "Cane dining chair",
     "nameAr": "كرسي طعام كان",
@@ -381,6 +390,7 @@ export const PRODUCTS: Product[] = [
     "category": "office",
     "icon": "Armchair",
     "color": "#3E4A3D",
+    "image": "https://images.pexels.com/photos/5793947/pexels-photo-5793947.jpeg?cs=tinysrgb&dpr=1&w=500",
     "price": 2899.11,
     "nameEn": "Focus work chair",
     "nameAr": "كرسي عمل فوكس",
@@ -421,6 +431,7 @@ export const PRODUCTS: Product[] = [
     "category": "outdoor",
     "icon": "Flower",
     "color": "#8A6D3B",
+    "image": "https://images.pexels.com/photos/27204128/pexels-photo-27204128/free-photo-of-a-wooden-table-and-chairs-outside-a-building.jpeg?cs=tinysrgb&dpr=1&w=500",
     "price": 1899.53,
     "nameEn": "Garden bench set",
     "nameAr": "طقم مقعد حديقة",
@@ -462,6 +473,7 @@ export const PRODUCTS: Product[] = [
     "category": "bedroom",
     "icon": "Lamp",
     "color": "#C08A5A",
+    "image": "https://images.pexels.com/photos/32684360/pexels-photo-32684360/free-photo-of-cozy-minimalist-room-with-floor-lamp-lighting.jpeg?cs=tinysrgb&dpr=1&w=500",
     "price": 399.29,
     "nameEn": "Paper floor lamp",
     "nameAr": "مصباح أرضي ورقي",
