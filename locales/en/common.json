@@ -1,109 +1,259 @@
 {
-  "nav.shop": "Shop",
-  "nav.collections": "Collections",
-  "nav.creators": "Creators",
-  "nav.how": "How it works",
-  "nav.faq": "FAQ",
-  "nav.cart": "Cart",
-  "hero.badge": "Demo store",
-  "hero.cta": "Browse products",
-  "hero.cta2": "How it works",
-  "toolbar.searchPh": "Search products",
-  "toolbar.all": "All",
-  "toolbar.sort": "Sort",
-  "toolbar.sortFeatured": "Featured",
-  "toolbar.sortPriceAsc": "Price: low to high",
-  "toolbar.sortPriceDesc": "Price: high to low",
-  "toolbar.sortRating": "Top rated",
-  "toolbar.results": "{{count}} products",
-  "toolbar.noResults": "No products match your search",
-  "toolbar.noResultsHint": "Try a different word or clear the filters",
-  "toolbar.clear": "Clear filters",
-  "product.add": "Add to cart",
-  "product.added": "Added to cart",
-  "product.details": "Details",
-  "product.inStock": "In stock",
-  "product.lowStock": "Only {{count}} left",
-  "product.outStock": "Out of stock",
-  "product.specs": "Specifications",
-  "product.compare": "Compare",
-  "product.addedCompare": "Added to compare",
-  "product.badgeNew": "New",
-  "product.badgeSale": "Sale",
-  "product.badgeBest": "Bestseller",
-  "product.reviews": "reviews",
-  "product.qty": "Quantity",
-  "cart.title": "Your cart",
-  "cart.empty": "Your cart is empty",
-  "cart.emptyHint": "Browse the shop and add something you like",
-  "cart.subtotal": "Subtotal",
-  "cart.checkout": "Checkout",
-  "cart.remove": "Remove",
-  "cart.total": "Total",
-  "cart.continue": "Continue shopping",
-  "cart.shipping": "Shipping calculated at checkout",
-  "checkout.title": "Checkout",
-  "checkout.demo": "Demo checkout. No real payment is taken.",
-  "checkout.name": "Full name",
-  "checkout.email": "Email",
-  "checkout.address": "Delivery address",
-  "checkout.place": "Place order",
-  "checkout.success": "Order placed",
-  "checkout.orderNo": "Order number",
-  "checkout.successHint": "A confirmation was sent to your email. This is a demo order.",
-  "checkout.downloads": "Your downloads",
-  "checkout.download": "Download",
-  "checkout.invalidName": "Enter your name",
-  "checkout.invalidEmail": "Enter a valid email",
-  "checkout.invalidAddress": "Enter a delivery address",
-  "wish.added": "Saved to wishlist",
-  "wish.removed": "Removed from wishlist",
-  "faq.title": "Questions, answered",
-  "footer.privacy": "Privacy policy",
-  "footer.terms": "Terms",
-  "footer.rights": "All rights reserved",
-  "footer.demo": "Demo storefront. Prices and products are samples.",
-  "common.close": "Close",
-  "common.back": "Back",
-  "common.viewAll": "View all",
-  "common.language": "Language",
-  "common.search": "Search",
-  "benefits.shipping": "Fast delivery",
-  "benefits.shippingText": "Orders leave the warehouse within two working days",
-  "benefits.secure": "Secure checkout",
-  "benefits.secureText": "Your details stay private",
-  "benefits.returns": "Easy returns",
-  "benefits.returnsText": "Return unused items within 14 days",
-  "how.title": "How it works",
-  "how.s1": "Browse and pick",
-  "how.s1t": "Filter by category, compare the details, and open any product for the full specification",
-  "how.s2": "Add to cart",
-  "how.s2t": "Your cart is saved on this device, so you can come back later",
-  "how.s3": "Check out",
-  "how.s3t": "Fill in your details and place a demo order in under a minute",
-  "common.skip": "Skip to content",
-  "common.currency": "EGP",
-  "cookie.text": "We use cookies to remember your language, cart, and wishlist on this device.",
-  "cookie.accept": "Accept",
-  "cookie.decline": "Decline",
-  "footer.privacyText": "This demo store saves your language, cart, and wishlist in your browser only. No personal data is sent to any server.",
-  "footer.termsText": "This is a demo storefront. Prices and products are samples, no real orders are placed, and no real payment is taken.",
-  "hero.title": "Furniture that makes a room feel like home",
-  "hero.sub": "Solid wood, woven fabric, and honest measurements for every room, with a demo checkout",
-  "hero.note": "Demo storefront. Prices and products are samples.",
-  "tagline": "Good rooms start with pieces that last, and measurements you can trust",
-  "rooms.title": "Shop by room",
-  "rooms.sub": "Pick a room and see the pieces made for it",
-  "faq.q1": "Is this a real store?",
-  "faq.a1": "No. Terra is a demo storefront. Prices and products are samples and no real payment is taken.",
-  "faq.q2": "Are dimensions listed for every piece?",
-  "faq.a2": "Yes. Open any product to see size, material, and assembly details.",
-  "faq.q3": "Is my cart saved?",
-  "faq.a3": "Yes. Your cart is saved in this browser, so it is still there when you come back.",
-  "faq.q4": "Do you deliver and assemble?",
-  "faq.a4": "This is a demo, so there are no real orders. A live store would list delivery and assembly at checkout.",
-  "faq.q5": "Can I return a piece?",
-  "faq.a5": "This is a demo, so there are no real orders. In a live store, unused items can be returned within 14 days.",
-  "faq.q6": "How do I change the language?",
-  "faq.a6": "Use the language button in the header. Your choice is saved for your next visit."
+  "nav": {
+    "product": "The pieces",
+    "features": "The wood",
+    "how": "Delivery",
+    "pricing": "Prices",
+    "faq": "FAQ",
+    "cta": "Order a sample",
+    "menu": "Menu",
+    "close": "Close",
+    "skip": "Skip to content",
+    "lang": "العربية"
+  },
+  "hero": {
+    "eyebrow": "Workshop in Damietta",
+    "title": "Furniture that outlives the flat",
+    "subtitle": "Sanad makes tables, shelves and beds in solid beech and oak, joined with mortise and tenon rather than screws. A wood sample arrives before you order, and the piece is assembled in the room it will live in.",
+    "proof": "Solid beech and oak · Mortise and tenon · Sample first",
+    "trust": "1,400 pieces delivered since 2018",
+    "photoAlt": "A wooden table in a living room",
+    "caption": "Made in Damietta, assembled at home"
+  },
+  "panel": {
+    "label": "A recent order",
+    "note": "Eight weeks from the deposit, and the sample comes in three days.",
+    "items": [
+      {
+        "name": "Dining table · 180 cm",
+        "meta": "Solid oak, oiled",
+        "value": "EGP 24,800"
+      },
+      {
+        "name": "Bench · 160 cm",
+        "meta": "Beech, same finish",
+        "value": "EGP 7,400"
+      },
+      {
+        "name": "Shelf · 3 bays",
+        "meta": "Oak, wall-fixed",
+        "value": "EGP 11,200"
+      },
+      {
+        "name": "Assembly",
+        "meta": "In the room, 90 minutes",
+        "value": "Included"
+      }
+    ]
+  },
+  "stats": {
+    "items": [
+      {
+        "value": "8",
+        "label": "weeks from deposit"
+      },
+      {
+        "value": "3",
+        "label": "days for a wood sample"
+      },
+      {
+        "value": "0",
+        "label": "screws in the frame"
+      },
+      {
+        "value": "1,400",
+        "label": "pieces delivered"
+      }
+    ],
+    "note": "The frame is joined with mortise and tenon, so it can be taken apart and moved without the joints loosening. Flat-pack it is not."
+  },
+  "problem": {
+    "eyebrow": "Why solid wood",
+    "title": "Particle board has one move in it",
+    "text": "A flat-pack table survives one flat. The second move, the joints are loose and the table wobbles for good.",
+    "items": [
+      {
+        "title": "Joined, not screwed",
+        "text": "Mortise and tenon, draw-bored, so the frame can be taken apart and put back."
+      },
+      {
+        "title": "Oiled, not lacquered",
+        "text": "A scratch is sanded and re-oiled at home. A lacquered top has to be stripped."
+      },
+      {
+        "title": "Sample before the order",
+        "text": "Three wood samples and the finish, posted, before you commit to a colour."
+      }
+    ]
+  },
+  "features": {
+    "eyebrow": "The wood",
+    "title": "What it is made of",
+    "items": [
+      {
+        "title": "Beech",
+        "text": "From a mill in Romania, kiln-dried to 8%, for the frames and the shelves."
+      },
+      {
+        "title": "Oak",
+        "text": "European oak for the tops, in 4 cm thickness, not veneered."
+      },
+      {
+        "title": "Hardwax oil",
+        "text": "Three coats, matte, food-safe on the dining tables."
+      },
+      {
+        "title": "Joinery",
+        "text": "Mortise and tenon, draw-bored pegs, no screws in any frame."
+      },
+      {
+        "title": "Repairs",
+        "text": "A dent is sanded and re-oiled at your home, free in the first two years."
+      },
+      {
+        "title": "Assembly",
+        "text": "Two people, ninety minutes, and the packaging leaves with them."
+      }
+    ]
+  },
+  "steps": {
+    "eyebrow": "Delivery",
+    "title": "Three steps",
+    "items": [
+      {
+        "title": "Sample",
+        "text": "Three woods and the finish, posted in three days."
+      },
+      {
+        "title": "The build",
+        "text": "Eight weeks in the workshop, with two photographs sent along the way."
+      },
+      {
+        "title": "Assembly",
+        "text": "Delivered and put together in the room, packaging taken away."
+      }
+    ]
+  },
+  "social": {
+    "eyebrow": "Owners",
+    "title": "After a move",
+    "items": [
+      {
+        "quote": "We took the table apart for the move and put it back with the same pegs. Three years on, no wobble, which is more than the flat-pack it replaced managed.",
+        "name": "Laila Hosny",
+        "role": "Dining table, 2021",
+        "avatar": "avatar-1.jpg"
+      },
+      {
+        "quote": "The sample came before I paid anything. I picked the oak from three pieces in my own light, not from a photo on a screen.",
+        "name": "Adel Riad",
+        "role": "Shelf and bench, 2023",
+        "avatar": "avatar-2.jpg"
+      }
+    ]
+  },
+  "pricing": {
+    "eyebrow": "Prices",
+    "title": "The pieces",
+    "subtitle": "Prices include delivery, assembly and the packaging taken away.",
+    "monthly": "Beech",
+    "yearly": "Oak",
+    "yearlyNote": "the same piece",
+    "note": "Prices in EGP. A 40% deposit starts the build; the rest on delivery.",
+    "popular": "Most ordered",
+    "tiers": [
+      {
+        "name": "Shelf",
+        "desc": "Three bays",
+        "priceMonthly": "EGP 8,400",
+        "priceYearly": "EGP 11,200",
+        "period": "per piece",
+        "features": [
+          "Wall-fixed",
+          "Six shelf heights",
+          "Assembly included"
+        ],
+        "cta": "Order a sample"
+      },
+      {
+        "name": "Dining table",
+        "desc": "180 by 90 cm",
+        "priceMonthly": "EGP 19,600",
+        "priceYearly": "EGP 24,800",
+        "period": "per piece",
+        "features": [
+          "Solid top, 4 cm",
+          "Food-safe oil",
+          "Two-year repairs"
+        ],
+        "cta": "Order a sample"
+      },
+      {
+        "name": "Bed frame",
+        "desc": "160 by 200 cm",
+        "priceMonthly": "EGP 22,400",
+        "priceYearly": "EGP 28,600",
+        "period": "per piece",
+        "features": [
+          "Slatted base",
+          "No screws",
+          "Assembly included"
+        ],
+        "cta": "Order a sample"
+      }
+    ]
+  },
+  "faq": {
+    "eyebrow": "FAQ",
+    "title": "Before you order",
+    "items": [
+      {
+        "q": "Why eight weeks?",
+        "a": "The wood is cut, joined and oiled in one workshop with two benches. We do not rush the oil coats."
+      },
+      {
+        "q": "Will the wood move?",
+        "a": "It moves a little with the seasons, which is normal for solid wood. The top is fixed with buttons so it can expand without cracking."
+      },
+      {
+        "q": "Can I see it first?",
+        "a": "The workshop in Damietta is open on Thursdays, and there is a small showroom in Cairo with three finished pieces."
+      }
+    ]
+  },
+  "final": {
+    "title": "Order a sample",
+    "text": "Three woods and the finish, posted in three days, before you decide anything.",
+    "cta": "Order a sample",
+    "note": "Free sample · Eight weeks · Assembly included",
+    "photoAlt": "A workshop with timber"
+  },
+  "form": {
+    "label": "Email",
+    "placeholder": "you@example.com",
+    "button": "Order a sample",
+    "errorRequired": "Enter your email to order a sample.",
+    "errorEmail": "That address does not look right. Check it and try again.",
+    "success": "Thanks. The samples are posted this week.",
+    "privacyNote": "We use your email for the sample and the order only."
+  },
+  "footer": {
+    "tagline": "Solid beech and oak furniture made in Damietta, joined without screws, with a sample posted before you order.",
+    "product": "The pieces",
+    "company": "The workshop",
+    "privacy": "Privacy policy",
+    "terms": "Terms of service",
+    "rights": "All rights reserved.",
+    "privacyText": "This is a demo store notice. Sanad keeps your order and delivery address.",
+    "termsText": "This is a demo store notice. A 40% deposit starts the build and is refundable for seven days."
+  },
+  "cookie": {
+    "text": "We use cookies to remember your language.",
+    "accept": "Accept",
+    "decline": "Decline"
+  },
+  "misc": {
+    "demo": "Demo store",
+    "backTop": "Back to top"
+  }
 }
